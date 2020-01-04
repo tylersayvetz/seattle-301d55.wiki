@@ -7,7 +7,7 @@ This takes whatever element you have selected, floats it to the left or right si
 ## Three Flows
 These elements are no longer in the same flow as the rest of the elements. By having left and right floats, you get three "flows" in the page, rather than one. 
 ### Clear
-The 'clear' property can be used to reset the left, right, both flows. 
+The 'clear' property can be used to reset the left, right, or both flows. 
 >.right-thingy {
 >
 >float: right;
