@@ -26,7 +26,7 @@ Here is a commonly seen RWD media query:
 These styles will be applied if the width of the viewport is between the two numbers. The things within the () are called "media features".
 
 ### Breakpoints:
-It is important to determine the points at which your website will switch styles to accommodate a different screen. Setting these points to common screen sizes is a bad idea because screen sizes are ever-changing and doing this actually doesnt address the problem. The problem is: when the website starts to break
+It is important to determine the points at which your website will switch styles to accommodate a different screen. Setting these points to common screen sizes is a bad idea because screen sizes are ever-changing and doing this actually doesn't address the problem. The task _IS_: when the website starts to break, change the styling. The task is _NOT_: when the screen size is small, change the styling. 
 
 
 
