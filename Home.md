@@ -26,7 +26,42 @@ Here is a commonly seen RWD media query:
 These styles will be applied if the width of the viewport is between the two numbers. The things within the () are called "media features".
 
 ### Breakpoints:
-It is important to determine the points at which your website will switch styles to accommodate a different screen. Setting these points to common screen sizes is a bad idea because screen sizes are ever-changing and doing this actually doesn't address the problem. The task _IS_: when the website starts to break, change the styling. The task is _NOT_: when the screen size is small, change the styling. 
+It is important to determine the points at which your website will switch styles to accommodate a different screen. Setting these points to common screen sizes is a bad idea because screen sizes are ever-changing and doing this actually doesn't address the problem. 
+The task _IS_: when the website starts to break, change the styling. The task is _NOT_: when the screen size is small, change the styling. 
+
+### Mobile first:
+Mobile First is the act of having the default styles (styles not contained within a media query) set to display well on a mobile device, and then having queries below that, which cater to larger screens. ex:
+>@media screen and (min-width: 400px)  {...}
+>
+>@media screen and (min-width: 600px)  {...}
+>
+>@media screen and (min-width: 1000px) {...}
+>
+>@media screen and (min-width: 1400px) {...}
+
+and/or:
+
+>body {
+>
+>  background: #ddd;
+>
+>}
+>
+>@media screen and (min-width: 800px) {
+>
+>  body {
+>
+>    background-image: url("bg.png") 50% 50% no-repeat;
+>
+>  }
+>
+>}
+
+
+
+
+
+
 
 
 
