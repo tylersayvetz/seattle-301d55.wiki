@@ -57,7 +57,8 @@ and/or:
 >
 >}
 
-
+## Iframes and embedded media
+When anything needs to be embedded in your site, iframe elements can be useful in containing them. 
 
 
 
