@@ -56,4 +56,10 @@ Unfortunately, it isn't always going to load before your page loads. In this cas
 Note the double pipes (||) (french fries) denoting 'or'. You can work through that statement.
 
 
+***
+
+***
+
+
 Ok that's the high-level conceptual behind jQuery. Remember it is NOT a language, but a very embellished Swiss Army Knife of a library. In most cases, it has way more functionality than you will even begin to use and is thus considered heavy-weight. But it works great! Use on.. 
+***
